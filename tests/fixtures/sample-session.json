@@ -1,0 +1,161 @@
+{
+  "tool": "Test Your Biases",
+  "version": "1.0.0",
+  "note": "Contains the scenario seed, the home market and all decisions. No name or other personal data.",
+  "seed": 12345,
+  "homeCode": "AT",
+  "decisions": {
+    "p1": {
+      "weights": {
+        "em": 0.1,
+        "home": 0.2,
+        "us": 0.2,
+        "eu": 0.2,
+        "bonds": 0.2,
+        "gold": 0.05,
+        "btc": 0.05
+      }
+    },
+    "p2": {
+      "keep": false,
+      "weights": {
+        "em": 0.098,
+        "home": 0.195,
+        "us": 0.22,
+        "eu": 0.195,
+        "bonds": 0.121,
+        "gold": 0.046,
+        "btc": 0.125
+      }
+    },
+    "p3": {
+      "accepted": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "keep": true
+    },
+    "p4": {
+      "sold": [
+        "brennholt",
+        "quillon"
+      ],
+      "keep": true
+    },
+    "p5": {
+      "bid": 90,
+      "investPct": 5,
+      "keep": true
+    },
+    "self": {
+      "predictedPercentile": 70,
+      "expectedValue": 120
+    }
+  },
+  "results": {
+    "path": [
+      100,
+      116.96695589049185,
+      80.52332091157457,
+      98.48359705901983,
+      104.7065435560774,
+      115.04080298349201
+    ],
+    "reference": [
+      100,
+      122.00201705886617,
+      85.38164592054612,
+      101.36726897778924,
+      108.85792599071293,
+      118.402009857597
+    ],
+    "finalValue": 115.04080298349201,
+    "percentile": 42.2,
+    "maxDrawdown": -0.3115720564108461,
+    "scores": {
+      "homeBias": 28.499928499928508,
+      "herding": 25.07751940305561,
+      "lossAversion": 37.5,
+      "disposition": 66.66666666666666,
+      "anchoring": 34.090909090909086,
+      "overconfidence": 55.599999999999994
+    },
+    "measures": {
+      "homeBias": {
+        "key": "homeBias",
+        "measurable": true,
+        "equityShare": 0.7,
+        "h": 0.28571428571428575,
+        "m": 0.001,
+        "ehb": 0.28499928499928506,
+        "score": 28.499928499928508
+      },
+      "herding": {
+        "key": "herding",
+        "measurable": true,
+        "before": 0.07484496119388878,
+        "after": 0.125,
+        "pp": 5.015503880611122,
+        "score": 25.07751940305561
+      },
+      "lossAversion": {
+        "key": "lossAversion",
+        "measurable": true,
+        "accepted": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "count": 2,
+        "consistent": true,
+        "lambdaLow": 1.5,
+        "lambdaHigh": 2,
+        "lambda": 1.75,
+        "lambdaText": "between 1.50 and 2.00",
+        "score": 37.5
+      },
+      "disposition": {
+        "key": "disposition",
+        "measurable": true,
+        "realizedGains": 2,
+        "paperGains": 1,
+        "realizedLosses": 0,
+        "paperLosses": 3,
+        "pgr": 0.6666666666666666,
+        "plr": 0,
+        "de": 0.6666666666666666,
+        "score": 66.66666666666666
+      },
+      "anchoring": {
+        "key": "anchoring",
+        "measurable": true,
+        "bid": 90,
+        "fairValue": 60,
+        "anchor": 148,
+        "ai": 0.3409090909090909,
+        "score": 34.090909090909086
+      },
+      "overconfidence": {
+        "key": "overconfidence",
+        "measurable": true,
+        "predicted": 70,
+        "actual": 42.2,
+        "op": 27.799999999999997,
+        "score": 55.599999999999994
+      },
+      "overestimation": {
+        "expected": 120,
+        "actual": 115.04080298349201,
+        "diff": 4.959197016507986,
+        "rel": 0.04310815717462968
+      }
+    }
+  }
+}

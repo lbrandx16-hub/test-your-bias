@@ -1,0 +1,12 @@
+{
+  "name": "test-your-biases",
+  "version": "1.0.0",
+  "description": "A behavioral investment game that shows decision patterns (home bias, herding, loss aversion, disposition effect, anchoring, overconfidence). Simulated money only, not investment advice.",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run-tests.js",
+    "test:ui": "node tests/ui-smoke.js",
+    "replay": "node tests/replay.js",
+    "stats": "node tests/stats-from-csv.js"
+  }
+}
